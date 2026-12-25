@@ -29,7 +29,7 @@ HTML_TEMPLATE = """
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Katalog Kopi Takengon — UMKM Gayo</title>
+  <title>Katalog Kopi Takengon - UMKM Gayo</title>
   <style>
     body { font-family: system-ui, sans-serif; background: #f6f3ee; color: #2b2118; margin: 0; padding: 24px; }
     .container { max-width: 960px; margin: 0 auto; }
@@ -59,7 +59,7 @@ HTML_TEMPLATE = """
       {% for p in products %}
       <div class="card">
         <h3>{{ p.name }}</h3>
-        <div class="meta">{{ p.origin }} · {{ p.weight }} · Stok: {{ p.stock }}</div>
+       <div class="meta">{{ p.origin }} | {{ p.weight }} | Stok: {{ p.stock }}</div>
         <div class="price">Rp {{ "{:,}".format(p.price | int).replace(",", ".") }}</div>
         <p style="margin:0; font-size:0.9rem;">{{ p.notes }}</p>
       </div>
