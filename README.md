@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36837516/README.md)
 # Katalog Produk UMKM Kopi Takengon
 
 Final Project Cloud Computing — **Kelompok 2 (Kelas ILKOM REG-01)**  
@@ -75,7 +74,7 @@ docker push ${ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/$REPO_NAME:v1
 - Seluruh layanan (App Runner, ECR, dan DynamoDB) wajib dihapus setelah presentasi/penilaian selesai.
 
 ## Anggota Kelompok 2
-- [Zulfitra] — NIM [25210047]
-- [Haikal] — NIM [25210061]
-- [Rayhan] — NIM [25210073]
-
+- [Nama Ketua] — NIM [NIM]
+- [Nama Anggota 2] — NIM [NIM]
+- [Nama Anggota 3] — NIM [NIM]
+- [Nama Anggota 4] — NIM [NIM]

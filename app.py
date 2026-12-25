@@ -52,7 +52,7 @@ HTML_TEMPLATE = """
     <header>
       <h1>Katalog Produk UMKM Kopi Takengon</h1>
       <p style="margin:0; opacity:0.9;">Kopi Arabika Gayo Asli Dataran Tinggi Aceh Tengah</p>
-      <span class="badge">Sumber Data: {{ source }}</span>
+      <span class="badge">Sumber Data: {{ data_source }}</span>
     </header>
 
     <div class="grid">
@@ -92,7 +92,7 @@ def index():
     else:
         products = LOCAL_PRODUCTS
         source = "Preview Lokal (Mock)"
-    return render_template_string(HTML_TEMPLATE, products=products, source=source)
+    return render_template_string(HTML_TEMPLATE, products=products, data_source=source)
 
 @app.route("/add", methods=["POST"])
 def add_product():
